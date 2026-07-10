@@ -1,0 +1,46 @@
+MANOJ: Hey everyone, welcome back to Development Sector Digest. I'm Manoj.
+NIDHI: And I'm Nidhi. So, um, today we're talking about a CEEW report called What Drives Rooftop Solar Installation Decisions in Indian Homes.
+MANOJ: Right, and this one's basically trying to figure out, you know, why some households actually go from hearing about rooftop solar to actually installing it, and why most don't.
+NIDHI: Yeah, it's a huge survey too, seventeen thousand ninety four households, across twenty one states and one union territory.
+MANOJ: Okay so, this is tied to the government scheme right, the Surya Ghar one?
+NIDHI: Pradhan Mantri Surya Ghar, Muft Bijli Yojana, yeah. Launched February twenty twenty four. And Manoj, here's a number that actually made me sit up. Since that scheme launched, the growth rate nearly doubled, from like forty five percent a year between twenty seventeen and twenty twenty three, to eighty five percent between twenty twenty four and twenty twenty six.
+MANOJ: That's, I mean, that's a real acceleration.
+NIDHI: It is. Six point nine million applications so far, four million households actually covered under the scheme.
+MANOJ: So why, um, why write a whole report if it's going that well?
+NIDHI: Because the target is ten million households by March twenty twenty seven. To get there from here, India needs to add point six million households every single month between now and then.
+MANOJ: Nidhi, that's a big jump from the current pace.
+NIDHI: It is, yeah. So, that's basically what the whole study is trying to unpack.
+MANOJ: Okay, walk me through what they actually found.
+NIDHI: So here's the funnel, Manoj, and it's, honestly, it's kind of brutal. Of all households surveyed, fifty seven percent are aware of rooftop solar specifically.
+MANOJ: Fifty seven.
+NIDHI: Fifty seven. Of those aware, only twenty six percent said they'd even consider it.
+MANOJ: Okay.
+NIDHI: And of that twenty six percent, only five percent actually initiated the installation process.
+MANOJ: Wait, five percent of the twenty six, or five percent of everyone surveyed?
+NIDHI: Five percent of everyone. And of those, just one point four percent of all households actually completed installation.
+MANOJ: So it's like, a wall at basically every stage.
+NIDHI: Right, and the report actually says this, the greatest opportunity in India's programme lies not in creating demand, but in enabling action.
+MANOJ: Huh. So awareness campaigns aren't really the answer anymore.
+NIDHI: Not on their own, no. And here's the twist though, Manoj. Among households that were previously unaware, once you actually inform them, fifty five percent say they're willing to adopt.
+MANOJ: Wait, higher than the twenty six percent, among people who already knew about it?
+NIDHI: Basically double, yeah. Which, I mean, that tells you something, that the information currently being delivered isn't landing well, even for people who already have it.
+MANOJ: That's wild. Did they, um, did they break it down by region at all?
+NIDHI: Yeah, this part's interesting too. Tamil Nadu and Odisha, high awareness actually converting into real intent. Delhi and Kerala, high awareness, but a real conversion gap, people know about it, just aren't moving. And Maharashtra's ahead on both, kind of a mature market, awareness and intent above the national average.
+MANOJ: So it's not one national story, it's like, five or six different regional stories.
+NIDHI: Exactly. And trust plays a role here too. Seventy one percent of households said government departments and officials were their most credible source, and people preferred in person visits over anything digital.
+MANOJ: Did outreach quality actually matter, or just, like, reach?
+NIDHI: Quality specifically. Adopters had gotten twice the exposure to things like solar fairs, radio ads, print ads, compared to non-adopters. So it's not just did the message arrive, it's how many times, and how targeted.
+MANOJ: Nidhi, what about cost? Feels like that's always the excuse people give.
+NIDHI: It's, honestly, it's the most fixable barrier in the whole thing. Seventy three percent of households who called RTS expensive, simply didn't know financing options existed.
+MANOJ: So it's an awareness gap, not a real affordability wall.
+NIDHI: Mostly, yeah. Though, for low electricity consumption households, even once they know about financing, the economics are just weaker for them specifically.
+MANOJ: And once someone actually gets it installed?
+NIDHI: Okay, this is the happiest stat honestly. Over ninety percent report a positive experience, eighty seven percent would recommend their vendor to someone else.
+MANOJ: So satisfied adopters are basically, like, a free marketing channel nobody's using yet.
+NIDHI: That's literally one of the recommendations, actually turning happy adopters into structured promoters, through things like open house events at gram sabhas and resident welfare meetings.
+MANOJ: What's the other big recommendation that stood out to you?
+NIDHI: Leading with the financial pitch first, you know, electricity bill savings before anything else, and addressing misconceptions early, like worries about backup power, before they turn into bad word of mouth.
+MANOJ: Alright, that's What Drives Rooftop Solar Installation Decisions in Indian Homes, CEEW, June twenty twenty six.
+NIDHI: Seventeen thousand households worth of data, basically.
+MANOJ: Thanks for listening, I'm Manoj.
+NIDHI: And I'm Nidhi. See you next time.

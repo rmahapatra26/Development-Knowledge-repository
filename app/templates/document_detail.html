@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}{{ document.title }}{% endblock %}
+{% block content %}
+<a class="back-link" href="{{ url_for('main.index') }}">&larr; Back to search</a>
+
+<article class="document-detail">
+  <h1>{{ document.title }}</h1>
+  <p class="document-meta">
+    {{ document.organization.name }}
+    {% if document.document_type %} &middot; {{ document.document_type.name }}{% endif %}
+    {% if document.published_date %} &middot; {{ document.published_date.strftime('%d %b %Y') }}{% endif %}
+  </p>
+
+  {% if document.abstract %}
+  <p class="document-abstract">{{ document.abstract }}</p>
+  {% endif %}
+
+  <p class="document-tags">
+    {% for sector in document.sectors %}<span class="tag">{{ sector.name }}</span>{% endfor %}
+    {% for tag in document.tags %}<span class="tag tag-secondary">{{ tag.name }}</span>{% endfor %}
+  </p>
+
+  <a class="source-link" href="{{ document.source_url }}" target="_blank" rel="noopener noreferrer">
+    View / download original at {{ document.organization.name }} &rarr;
+  </a>
+</article>
+
+{% if related %}
+<section class="related">
+  <h2>More from {{ document.organization.name }}</h2>
+  <ul class="document-list">
+    {% for doc in related %}
+    <li class="document-card">
+      <a class="document-title" href="{{ url_for('main.document_detail', document_id=doc.id) }}">{{ doc.title }}</a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+{% endblock %}

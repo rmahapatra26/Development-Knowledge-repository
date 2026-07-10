@@ -1,0 +1,162 @@
+:root {
+  --ink: #1f2a24;
+  --muted: #5c6b63;
+  --line: #d9e0da;
+  --accent: #1d6e56;
+  --bg: #f7f8f5;
+  --card: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.site-header {
+  padding: 24px;
+  border-bottom: 1px solid var(--line);
+  background: var(--card);
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.tagline {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.search-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.search-bar input[type="text"] {
+  flex: 1;
+  min-width: 200px;
+}
+
+.search-bar input, .search-bar select, .search-bar button {
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.year-input { width: 90px; }
+
+.search-bar button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.result-count {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.document-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.document-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.document-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.document-title:hover { color: var(--accent); }
+
+.document-meta {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 4px 0;
+}
+
+.document-abstract {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 8px 0;
+}
+
+.tag {
+  display: inline-block;
+  background: #e6f1ec;
+  color: var(--accent);
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  margin-right: 6px;
+}
+
+.tag-secondary {
+  background: #eee;
+  color: var(--muted);
+}
+
+.no-results {
+  color: var(--muted);
+  padding: 24px 0;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.document-detail h1 {
+  margin-bottom: 4px;
+}
+
+.source-link {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 16px;
+  background: var(--accent);
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.related { margin-top: 32px; }
+
+.site-footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  padding: 24px;
+}
