@@ -29,7 +29,10 @@
   <button type="submit">Search</button>
 </form>
 
-<p class="result-count">{{ result_count }} document{{ 's' if result_count != 1 else '' }} found</p>
+<p class="result-count">
+  {{ result_count }} document{{ 's' if result_count != 1 else '' }} found
+  {% if shown_count < result_count %}(showing first {{ shown_count }}, narrow your search to see more){% endif %}
+</p>
 
 <ul class="document-list">
   {% for doc in results %}

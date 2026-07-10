@@ -14,13 +14,15 @@ def index():
     document_type_slug = request.args.get("type", "")
     year = request.args.get("year", "")
 
-    results = search_documents(
+    query = search_documents(
         q=q or None,
         organization_slug=organization_slug or None,
         sector_slug=sector_slug or None,
         document_type_slug=document_type_slug or None,
         year=year or None,
-    ).limit(200).all()
+    )
+    total_count = query.count()
+    results = query.limit(500).all()
 
     return render_template(
         "index.html",
@@ -33,7 +35,8 @@ def index():
         selected_sector=sector_slug,
         selected_type=document_type_slug,
         selected_year=year,
-        result_count=len(results),
+        result_count=total_count,
+        shown_count=len(results),
     )
 
 
